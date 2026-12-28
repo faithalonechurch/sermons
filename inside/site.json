@@ -1,0 +1,170 @@
+{
+ "form": 1,
+ "kit": "0.11.1",
+ "url": "https://faithalone.dev/sermons",
+ "base": "/sermons/",
+ "title": "Faith Alone Church Sermons",
+ "church": "Faith Alone Church",
+ "language": "en",
+ "count": 7,
+ "styles": [
+  "/sermons/assets/ck.css"
+ ],
+ "sections": [
+  {
+   "kind": "search",
+   "label": "Search",
+   "href": "/sermons/"
+  },
+  {
+   "kind": "scripture",
+   "label": "Scripture",
+   "href": "/sermons/scripture/"
+  },
+  {
+   "kind": "topics",
+   "label": "Topics",
+   "href": "/sermons/topics/"
+  },
+  {
+   "kind": "all",
+   "label": "Sermons",
+   "href": "/sermons/all/"
+  }
+ ],
+ "listen": {
+  "label": "Listen on Spotify",
+  "href": "https://open.spotify.com/show/04wrST8mw6FGVw96keAFzP"
+ },
+ "must_show": [
+  {
+   "about": "bible",
+   "html": "Scripture text is from the <a href=\"https://berean.bible\">Berean Standard Bible</a> (public domain).",
+   "text": "Scripture text is from the Berean Standard Bible (public domain)."
+  },
+  {
+   "about": "transcripts",
+   "html": "Transcripts are machine-generated and may contain errors. Listen to the audio to confirm a quote.",
+   "text": "Transcripts are machine-generated and may contain errors. Listen to the audio to confirm a quote."
+  },
+  {
+   "about": "credit",
+   "html": "Created with the Sermon Indexer tool from <a href=\"https://solafide.dev\">solafide.dev</a>.",
+   "text": "Created with the Sermon Indexer tool from solafide.dev."
+  }
+ ],
+ "topics": [
+  {
+   "name": "God's Love and Mercy",
+   "group": "Knowing God",
+   "about": "His steadfast love, compassion and kindness toward sinners.",
+   "href": "/sermons/topics/gods-love-and-mercy/",
+   "sermons": 3,
+   "sections": 0
+  },
+  {
+   "name": "God's Sovereignty",
+   "group": "Knowing God",
+   "about": "God's rule over all things, and his plan that cannot fail.",
+   "href": "/sermons/topics/gods-sovereignty/",
+   "sermons": 1,
+   "sections": 0
+  },
+  {
+   "name": "God's Greatness",
+   "group": "Knowing God",
+   "about": "His power, majesty and glory, and our smallness before him.",
+   "href": "/sermons/topics/gods-greatness/",
+   "sermons": 1,
+   "sections": 0
+  },
+  {
+   "name": "Who Jesus Is",
+   "group": "Knowing God",
+   "about": "The person of Christ: his deity, humanity and offices.",
+   "href": "/sermons/topics/who-jesus-is/",
+   "sermons": 1,
+   "sections": 0
+  },
+  {
+   "name": "The Bible",
+   "group": "Knowing God",
+   "about": "The authority, truth and sufficiency of God's Word.",
+   "href": "/sermons/topics/the-bible/",
+   "sermons": 1,
+   "sections": 0
+  },
+  {
+   "name": "Worship",
+   "group": "Knowing God",
+   "about": "Praising God, alone and gathered with his people.",
+   "href": "/sermons/topics/worship/",
+   "sermons": 1,
+   "sections": 0
+  },
+  {
+   "name": "Thankfulness and Joy",
+   "group": "Knowing God",
+   "about": "Gratitude and gladness in God in every circumstance.",
+   "href": "/sermons/topics/thankfulness-and-joy/",
+   "sermons": 0,
+   "sections": 1
+  },
+  {
+   "name": "The Gospel",
+   "group": "The gospel",
+   "about": "The good news of salvation in Jesus Christ.",
+   "href": "/sermons/topics/the-gospel/",
+   "sermons": 3,
+   "sections": 0
+  },
+  {
+   "name": "Grace",
+   "group": "The gospel",
+   "about": "God's undeserved favor that saves and sustains us.",
+   "href": "/sermons/topics/grace/",
+   "sermons": 3,
+   "sections": 0
+  },
+  {
+   "name": "The Cross",
+   "group": "The gospel",
+   "about": "Christ's death for sinners and what it accomplished.",
+   "href": "/sermons/topics/the-cross/",
+   "sermons": 0,
+   "sections": 3
+  },
+  {
+   "name": "Repentance",
+   "group": "The gospel",
+   "about": "Turning from sin to God, and confessing honestly.",
+   "href": "/sermons/topics/repentance/",
+   "sermons": 2,
+   "sections": 0
+  },
+  {
+   "name": "Assurance of Salvation",
+   "group": "The gospel",
+   "about": "Knowing that we belong to Christ and are secure in him.",
+   "href": "/sermons/topics/assurance-of-salvation/",
+   "sermons": 0,
+   "sections": 2
+  },
+  {
+   "name": "Holiness",
+   "group": "Growing as a Christian",
+   "about": "Being set apart for God in how we think and live.",
+   "href": "/sermons/topics/holiness/",
+   "sermons": 0,
+   "sections": 1
+  },
+  {
+   "name": "Sin and Temptation",
+   "group": "Growing as a Christian",
+   "about": "The nature of sin, and how to fight it.",
+   "href": "/sermons/topics/sin-and-temptation/",
+   "sermons": 0,
+   "sections": 2
+  }
+ ]
+}
